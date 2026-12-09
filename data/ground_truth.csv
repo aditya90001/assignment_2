@@ -1,0 +1,9 @@
+instance_id,class,x_min,y_min,x_max_exclusive,y_max_exclusive
+apple_1,Apple,150,162,290,298
+apple_2,Apple,280,162,420,298
+apple_3,Apple,618,145,762,285
+apple_4,Apple,760,432,900,568
+orange_1,Orange,147,464,293,606
+orange_2,Orange,282,464,428,606
+orange_3,Orange,586,453,734,597
+orange_4,Orange,763,175,907,315

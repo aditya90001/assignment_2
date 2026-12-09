@@ -1,0 +1,39 @@
+{
+  "iou_threshold": 0.5,
+  "tp": 8,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "predicted_count": 8,
+  "actual_count": 8,
+  "count_error": 0,
+  "per_class": {
+    "Apple": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 4,
+      "actual_count": 4,
+      "count_error": 0
+    },
+    "Orange": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 4,
+      "actual_count": 4,
+      "count_error": 0
+    }
+  },
+  "input": "C:\\Users\\DELL\\OneDrive\\Desktop\\exam_setu\\data\\input.jpg",
+  "ground_truth": "C:\\Users\\DELL\\OneDrive\\Desktop\\exam_setu\\data\\ground_truth.csv",
+  "runtime_ms": 687.1205000206828
+}

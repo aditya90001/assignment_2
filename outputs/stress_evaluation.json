@@ -1,0 +1,272 @@
+{
+  "notice": "Synthetic fixture stress checks only; these results are not real-fruit performance.",
+  "iou_threshold": 0.5,
+  "scenarios": {
+    "touching_and_separated": {
+      "description": "Original synthetic fixture with isolated fruit and two touching pairs.",
+      "iou_threshold": 0.5,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 8,
+      "actual_count": 8,
+      "count_error": 0,
+      "per_class": {
+        "Apple": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        },
+        "Orange": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        }
+      },
+      "runtime_ms": 630.4679999593645
+    },
+    "mild_brightness_change": {
+      "description": "Synthetic brightness adjustment (alpha=0.92, beta=12).",
+      "iou_threshold": 0.5,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 8,
+      "actual_count": 8,
+      "count_error": 0,
+      "per_class": {
+        "Apple": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        },
+        "Orange": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        }
+      },
+      "runtime_ms": 694.2504000617191
+    },
+    "soft_synthetic_shadows": {
+      "description": "Added low-opacity blurred elliptical shadows under the synthetic shapes.",
+      "iou_threshold": 0.5,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 8,
+      "actual_count": 8,
+      "count_error": 0,
+      "per_class": {
+        "Apple": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        },
+        "Orange": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        }
+      },
+      "runtime_ms": 609.5869999844581
+    },
+    "scale_85_percent": {
+      "description": "Resized the synthetic fixture to 85%; ground-truth boxes were scaled.",
+      "iou_threshold": 0.5,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 8,
+      "actual_count": 8,
+      "count_error": 0,
+      "per_class": {
+        "Apple": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        },
+        "Orange": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        }
+      },
+      "runtime_ms": 457.6321999775246
+    },
+    "rotate_90_clockwise": {
+      "description": "Rotated the synthetic fixture 90 degrees clockwise.",
+      "iou_threshold": 0.5,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 8,
+      "actual_count": 8,
+      "count_error": 0,
+      "per_class": {
+        "Apple": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        },
+        "Orange": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 4,
+          "actual_count": 4,
+          "count_error": 0
+        }
+      },
+      "runtime_ms": 600.1345999538898
+    },
+    "orange_like_background": {
+      "description": "Replaced the neutral background with a saturated orange-like colour.",
+      "iou_threshold": 0.5,
+      "tp": 0,
+      "fp": 1,
+      "fn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "predicted_count": 1,
+      "actual_count": 8,
+      "count_error": 7,
+      "per_class": {
+        "Apple": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "predicted_count": 0,
+          "actual_count": 4,
+          "count_error": 4
+        },
+        "Orange": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "predicted_count": 1,
+          "actual_count": 4,
+          "count_error": 3
+        }
+      },
+      "runtime_ms": 366.8498999904841
+    },
+    "separated_fruit_crop": {
+      "description": "Crop containing two non-touching fruit from the synthetic fixture.",
+      "iou_threshold": 0.5,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "predicted_count": 2,
+      "actual_count": 2,
+      "count_error": 0,
+      "per_class": {
+        "Apple": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 1,
+          "actual_count": 1,
+          "count_error": 0
+        },
+        "Orange": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "predicted_count": 1,
+          "actual_count": 1,
+          "count_error": 0
+        }
+      },
+      "runtime_ms": 52.643900038674474
+    }
+  }
+}
